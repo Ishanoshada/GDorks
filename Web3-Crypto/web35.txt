@@ -1,0 +1,100 @@
+filetype:sol "pragma solidity" "private key"
+filetype:sol "private key" "0x"
+filetype:sol "etherscan" "apikey"
+site:github.com "hardhat.config" "PRIVATE_KEY"
+site:github.com "foundry.toml" "etherscan"
+site:github.com ".env.example" "PRIVATE_KEY"
+site:github.com ".env" "PRIVATE_KEY" "infura"
+site:github.com "deploy.js" "privateKey"
+site:github.com "deploy.ts" "privateKey"
+site:github.com "wallet.privateKey"
+site:github.com "process.env.PRIVATE_KEY"
+site:github.com "ETHERSCAN_API_KEY" ".env"
+site:github.com "SNOWTRACE_API_KEY" ".env"
+site:github.com "INFURA_API_KEY" ".env"
+site:github.com "ALCHEMY_URL" ".env"
+site:github.com "MNEMONIC" ".env"
+site:github.com "seed" "wallet" "json"
+site:github.com "wallet-backup"
+site:github.com "crypto-wallet"
+site:github.com "metamask" "seed"
+site:github.com "web3" "secret" ".env"
+site:github.com "solidity" "hardcoded" "key"
+site:github.com "audit" "report" "critical" "smart contract"
+site:github.com "reentrancy" "vulnerable" "solidity"
+site:github.com "selfdestruct" "solidity"
+site:github.com "tx.origin" "solidity"
+site:github.com "delegatecall" "solidity"
+site:github.com "unchecked" "solidity"
+site:github.com "flashloan" "solidity"
+site:github.com "oracle" "manipulation" "solidity"
+site:github.com "signature" "replay" "solidity"
+site:github.com "ecrecover" "solidity"
+site:github.com "assembly" "solidity" "mstore"
+site:github.com "OpenZeppelin" "Ownable" "constructor"
+site:github.com "npm" "web3" "token"
+site:github.com "postinstall" "wallet" "stealer"
+site:github.com "package.json" "ethers" "wallet"
+filetype:pdf "smart contract" audit report
+filetype:pdf "DeFi" "exploit" post-mortem
+filetype:pdf "bridge" "hack" analysis
+filetype:pdf "crypto" "private key" recovery
+intitle:"Smart Contract Audit"
+intitle:"Audit Report" "Solidity"
+intitle:"DeFi" "Post Mortem"
+intitle:"Incident Report" "crypto"
+intitle:"Bug Bounty" "smart contract"
+intitle:"Immunefi" "Bounty"
+inurl:/bug-bounty "smart contract"
+inurl:/bounty/ "Immunefi"
+intitle:"Hacken" "Audit"
+intitle:"CertiK" "Audit"
+intitle:"OpenZeppelin" "Security"
+intitle:"Trail of Bits" "Audit"
+intitle:"ConsenSys Diligence"
+intitle:"Spearbit" "Audit"
+intitle:"Code4rena" "Report"
+intitle:"Sherlock" "Audit"
+inurl:/audits/ "pdf"
+intitle:"Echidna" "Fuzzing"
+intitle:"Foundry" "Fuzz"
+intitle:"Slither" "Detector"
+intitle:"Mythril" "Analysis"
+intitle:"Manticore" "Symbolic"
+intitle:"Solhint" "Lint"
+intitle:"Aderyn" "Report"
+intitle:"Scribble" "Instrumentation"
+intitle:"Semgrep" "Solidity"
+filetype:json "abi" "name" "inputs"
+inurl:/artifacts/ "json" "abi"
+inurl:/deployments/ "json" "address"
+filetype:json "bytecode" "deployedBytecode"
+inurl:/build/contracts/
+intitle:"Index of" "artifacts"
+intitle:"Index of" "cache"
+intitle:"Index of" "solidity-files-cache.json"
+inurl:/broadcast/ "run-latest.json"
+filetype:json "transactions" "contractAddress"
+filetype:json "chainId" "gasUsed"
+intitle:"Ethereum" "private key" filetype:txt
+"geth" "keystore" "password" filetype:txt
+"web3" "secret key" filetype:txt
+"crypto" "secret" filetype:log
+"etherscan" "apikey=" filetype:log
+"infura" "projectid=" filetype:log
+"alchemy" "apikey=" filetype:log
+"blockfrost" "project_id"
+"helius" "api-key"
+"quicknode" "token"
+"moralis" "X-API-Key"
+"private key" "seed" site:gist.github.com
+"wallet" "mnemonic" filetype:log
+"keystore" "mac" filetype:json
+"eth" "private key" site:pastebin.com
+"bitcoin" "private key" site:pastebin.com
+"solana" "private key" site:pastebin.com
+"wallet" "backup" "password" filetype:zip
+"metamask" "vault" filetype:json
+"crypto" "wallet" "seed" filetype:pdf
+"blockchain" "audit" filetype:pdf "vulnerability"
+"smart contract" "exploit" filetype:pdf "loss"

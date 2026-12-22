@@ -1,0 +1,100 @@
+site:github.com "BEGIN PRIVATE KEY" "WALLET"
+site:github.com "PRIVATE KEY" "ethereum"
+site:github.com "PRIVATE KEY" "bitcoin"
+site:github.com "MNEMONIC" "=" -test
+site:github.com "SEED_PHRASE"
+site:github.com "mnemonic" "wallet" -test
+site:github.com "PRIVATE_KEY" "0x" -test
+site:github.com "ETH_PRIVATE_KEY"
+site:github.com "DEPLOYER_PRIVATE_KEY"
+site:github.com "PK=" "0x" -test
+site:github.com "wallet.json" "address"
+site:github.com "keystore" "crypto" "cipher"
+site:github.com "UTC--" "keystore"
+site:github.com "ETHERSCAN_API_KEY"
+site:github.com "INFURA_PROJECT_ID"
+site:github.com "ALCHEMY_API_KEY"
+site:github.com "QUICKNODE_URL"
+site:github.com "BSCSCAN_API_KEY"
+site:github.com "POLYGONSCAN_API_KEY"
+site:github.com "ARBISCAN_API_KEY"
+site:github.com "SNOWTRACE_API_KEY"
+site:github.com "FTMSCAN_API_KEY"
+site:github.com "web3.storage" "token"
+site:github.com "PINATA_API_KEY"
+site:github.com "PINATA_SECRET_API_KEY"
+site:github.com "NFT_STORAGE_API_KEY"
+site:github.com "MORALIS_API_KEY"
+site:github.com "HELIUS_API_KEY"
+site:github.com "SOLANA_PRIVATE_KEY"
+site:github.com "SECRET_KEY" "solana" -test
+site:github.com "wallet.dat"
+site:github.com "electrum" "wallet"
+site:github.com "seed.txt" "wallet"
+site:github.com "seedphrase" "wallet"
+site:github.com "METAMASK_PRIVATE_KEY"
+site:github.com "PRIVATE_KEY" "hardhat.config"
+site:github.com "PRIVATE_KEY" "foundry.toml"
+site:github.com "PRIVATE_KEY" "truffle-config"
+site:github.com ".env" "PRIVATE_KEY" "MAINNET"
+filetype:env "PRIVATE_KEY"
+filetype:env "MNEMONIC"
+filetype:env "INFURA_KEY"
+filetype:env "ALCHEMY_KEY"
+filetype:env "ETHERSCAN_API_KEY"
+filetype:env "SOLANA_PRIVATE_KEY"
+filetype:json "crypto" "cipher" "kdf" "address"
+filetype:json "mnemonic" "address"
+filetype:txt "seed phrase" "wallet"
+filetype:txt "private key" "bitcoin"
+filetype:txt "private key" "ethereum"
+intitle:"Index of" "wallet.dat"
+intitle:"Index of" "keystore"
+intitle:"Index of" ".ethereum"
+intitle:"Index of" "UTC--"
+intitle:"Index of" "*.key"
+intitle:"Index of" "id_rsa"
+inurl:/.ethereum/keystore
+inurl:/.bitcoin/wallet.dat
+inurl:/wallet.dat
+inurl:/keystore/UTC--
+inurl:/.config/geth/keystore
+inurl:/.solana/id.json
+inurl:/.near-credentials/
+inurl:/.terra/
+inurl:/.osmosis/
+inurl:/.monero/
+intitle:"MetaMask" "Secret Recovery Phrase"
+intitle:"MetaMask" "Import Wallet"
+"Secret Recovery Phrase" filetype:txt
+"12-word" "seed phrase" filetype:txt
+"24-word" "seed phrase" filetype:txt
+"seed phrase" "wallet" site:pastebin.com
+"private key" "wallet" site:pastebin.com
+"mnemonic" "wallet" site:pastebin.com
+"seed phrase" site:gist.github.com
+"private key" "0x" site:gist.github.com
+"PRIVATE KEY" "BEGIN" site:gist.github.com
+"xprv" "wallet"
+"xpub" "wallet"
+"tprv" site:github.com
+"bc1q" "private key"
+"bc1p" "private key"
+"0x" "PRIVATE_KEY=" filetype:env
+"0x" "PRIVATE_KEY=" site:pastebin.com
+"wallet.json" "encrypted"
+"keystore.json" "address"
+"keystore" "password" filetype:json
+"solana" "keypair.json"
+"id.json" "solana" site:github.com
+"keypair.json" "secretKey"
+"trustwallet" "mnemonic"
+"phantom" "private key"
+"exodus" "wallet" "backup"
+"coinbase" "wallet" "seed"
+"ledger" "recovery" "phrase"
+"trezor" "seed" "backup"
+"trust wallet" "passphrase"
+"crypto" "wallet" "password.txt"
+crypto wallet backup filetype:zip
+crypto wallet backup filetype:rar

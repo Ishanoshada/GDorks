@@ -1,0 +1,100 @@
+inurl:/api/mobile "login"
+inurl:/api/mobile "register"
+inurl:/api/mobile "token"
+inurl:/api/mobile "version"
+inurl:/api/mobile "config"
+inurl:/api/app "login"
+inurl:/api/app "token"
+inurl:/api/app "user"
+inurl:/api/app "device"
+inurl:/api/app "version"
+inurl:/v1/mobile "login"
+inurl:/v1/app "login"
+inurl:/v1/app "version"
+inurl:/mobile/login
+inurl:/mobile/register
+inurl:/mobile/token
+inurl:/mobile/config
+inurl:/mobile/profile
+inurl:/mobile/user
+inurl:/mobile/device
+inurl:/mobile/settings
+inurl:/mobile/version
+inurl:/mobile/check
+inurl:/mobile/ping
+inurl:/mobile/health
+inurl:/m/login
+inurl:/m/register
+inurl:/m/profile
+inurl:/app/login
+inurl:/app/register
+inurl:/app/profile
+inurl:/app/version
+inurl:/app/config
+inurl:/app/device
+inurl:/app/token
+inurl:/app/dashboard
+inurl:/android/
+inurl:/ios/
+inurl:/iphone/
+inurl:/ipad/
+inurl:/apk/
+inurl:/ipa/
+inurl:/mobile-app/
+inurl:/mobileapp/
+inurl:/apps/mobile
+inurl:/download/app
+inurl:/download/apk
+intitle:"Index of" "ipa"
+intitle:"Index of" "apk"
+intitle:"Index of" "mobile"
+intitle:"Index of" "android"
+intitle:"Index of" "ios"
+intitle:"Download App" "Android"
+intitle:"Download App" "iOS"
+intitle:"Get it on Google Play"
+intitle:"Download on the App Store"
+site:play.google.com "internal"
+site:play.google.com "closed testing"
+site:play.google.com "beta"
+site:apps.apple.com "TestFlight"
+intitle:"TestFlight" "Beta"
+intitle:"TestFlight" "Join"
+intitle:"Internal Testing" "Android"
+intitle:"Closed Testing" "Android"
+intitle:"Firebase App Distribution"
+intitle:"App Distribution" "Tester"
+inurl:/app-distribution/
+inurl:/testers "App Distribution"
+inurl:/invite "TestFlight"
+inurl:/join "TestFlight"
+inurl:/redeem "TestFlight"
+inurl:/.well-known/assetlinks.json
+inurl:/.well-known/apple-app-site-association
+intitle:"assetlinks.json"
+intitle:"apple-app-site-association"
+intitle:"Digital Asset Links"
+intext:"handle_all_urls" "android_app"
+intext:"com.apple.developer.associated-domains"
+intext:"applinks" "android"
+intext:"intent-filter" "android:autoVerify"
+filetype:json "applinks" "apps"
+filetype:xcode "DEVELOPMENT_TEAM"
+intitle:"Smart App Banner"
+inurl:/app-banner "iPhone"
+intitle:"Deep Link" "Test"
+inurl:/deeplink
+inurl:/universal-link
+intitle:"Branch.io" "Deep Link"
+intitle:"AppsFlyer" "OneLink"
+inurl:/onelink "AppsFlyer"
+intitle:"Adjust" "Deep Link"
+intitle:"Singular" "Deep Link"
+intitle:"Firebase Dynamic Links"
+inurl:/__/firebase/init.js
+inurl:/__/firebase/init.json
+intitle:"Firebase" "Hosting"
+intitle:"Firebase" "Project"
+inurl:/api/v1/app/version
+inurl:/api/v1/app/config
+inurl:/api/v1/app/register

@@ -1,0 +1,100 @@
+site:github.com "google-services.json"
+site:github.com "google-services.json" "api_key"
+site:github.com "GoogleService-Info.plist"
+site:github.com "GoogleService-Info.plist" "API_KEY"
+site:github.com "com.google.firebase" "api_key"
+filetype:json "firebase" "api_key"
+filetype:json "project_info" "gcm_defaultSenderId"
+filetype:json "mobilesdk_app_id"
+filetype:xml "firebase_database_url"
+filetype:xml "google_api_key"
+intext:"AIza" "firebase"
+intext:"AIza" "android"
+intext:"AIza" "com.google.android"
+intitle:"Index of" "google-services.json"
+intitle:"Index of" "GoogleService-Info.plist"
+inurl:/google-services.json
+inurl:/GoogleService-Info.plist
+intitle:"Index of" ".apk"
+intitle:"Index of" ".ipa"
+intitle:"Index of" "AndroidManifest.xml"
+intitle:"Index of" "classes.dex"
+intitle:"Index of" "strings.xml"
+intitle:"Index of" "network_security_config.xml"
+inurl:/AndroidManifest.xml
+inurl:/classes.dex
+inurl:/resources.arsc
+inurl:/lib/arm64-v8a/
+inurl:/lib/armeabi-v7a/
+filetype:apk "admin"
+filetype:apk "debug"
+filetype:apk "firebase"
+filetype:ipa "Payload"
+intitle:"APK" "Download"
+intitle:"Android App" "Download"
+intitle:"Mobile App" "Download"
+intitle:"App" "APK" "Version"
+inurl:/apk/ "download"
+inurl:/apps/ "apk"
+inurl:/mobile/ "api"
+inurl:/mobile/ "login"
+inurl:/mobile/ "app"
+inurl:/mobile-api/
+inurl:/api/mobile/
+inurl:/api/app/
+inurl:/app-api/
+inurl:/api/v1/mobile
+inurl:/api/v2/mobile
+inurl:/api/v3/mobile
+inurl:/mobileapi/
+inurl:/m/api/
+intitle:"Flutter" "Web"
+intitle:"Flutter" "App"
+intitle:"React Native" "App"
+intitle:"React Native" "Debug"
+intitle:"Expo" "App"
+intitle:"Expo" "Snack"
+intitle:"Ionic" "App"
+intitle:"Cordova" "App"
+intitle:"Capacitor" "App"
+intitle:"NativeScript" "App"
+intitle:"Android" "WebView"
+intitle:"Android" "Admin"
+intitle:"Android" "Login"
+intitle:"iOS" "Login"
+intitle:"Mobile" "Login"
+intitle:"Mobile" "Admin"
+intitle:"Mobile" "Dashboard"
+intitle:"Mobile" "API"
+intitle:"Companion App"
+intitle:"Companion" "Pairing"
+intext:"React Native" "bundle"
+intext:"Expo" "manifest"
+intext:"Flutter" "main.dart.js"
+inurl:/flutter_service_worker.js
+inurl:/main.dart.js
+inurl:/index.android.bundle
+inurl:/index.ios.bundle
+inurl:/assets/index.android.bundle
+inurl:/assets/index.ios.bundle
+inurl:/assets/flutter_assets/
+inurl:/build/web/ "flutter"
+intitle:"Index of" "flutter_assets"
+intitle:"Index of" "index.android.bundle"
+intitle:"Index of" "main.dart.js"
+inurl:/static/js/main. "react"
+site:github.com "index.android.bundle"
+site:github.com "main.dart.js"
+site:github.com "capacitor.config"
+site:github.com "config.xml" "cordova"
+site:github.com "ionic.config.json"
+site:github.com "app.json" "expo"
+site:github.com "eas.json" "expo"
+site:github.com "android/app/build.gradle" "signingConfigs"
+site:github.com "build.gradle" "storePassword"
+site:github.com "key.properties" "storePassword"
+site:github.com "key.properties" "keyPassword"
+site:github.com "gradle.properties" "RELEASE_STORE_PASSWORD"
+intitle:"Index of" "firebase.json"
+intitle:"Index of" "app.json"
+intitle:"Index of" "manifest.json"

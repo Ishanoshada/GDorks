@@ -131,6 +131,18 @@ Dive into the world of Google dorks with over 320+ categories and a whopping 3M+
     - iot3.txt
     - iot4.txt
     - iot5.txt
+  - Web3-Crypto/
+    - web31.txt
+    - web32.txt
+    - web33.txt
+    - web34.txt
+    - web35.txt
+  - Mobile-Apps/
+    - mobile1.txt
+    - mobile2.txt
+    - mobile3.txt
+    - mobile4.txt
+    - mobile5.txt
   - CCTV/
    - README.md
    - cctv.txt

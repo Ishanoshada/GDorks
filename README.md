@@ -61,6 +61,8 @@ If you like this project, please consider giving it a star ⭐️ on GitHub. You
 
 Dive into the world of Google dorks with over 320+ categories and a whopping 3M+ dorks waiting to be uncovered!
 
+> **2026 Edition:** [`dorks-2026.txt`](dorks-2026.txt) adds 1,336 curated dorks for 2026 trends — CISA KEV / actively exploited CVEs (2025–2026), exposed AI/LLM infrastructure (Ollama, vLLM, Open WebUI, Flowise, n8n, Dify, Langflow, LiteLLM), MCP server & agent config leaks, AI-era API key leaks, cloud/Kubernetes exposure, edge gateway targets (Citrix, Fortinet, Ivanti, PAN-OS, Cisco, SonicWall, SharePoint), modern web stacks (Next.js/React2Shell), and supply-chain/dev-tool exposures.
+
 ## File Structure
 
 ```Markdown
@@ -112,7 +114,7 @@ Dive into the world of Google dorks with over 320+ categories and a whopping 3M+
   - Netflix/
    - 48.txt
    - ...
-  - dorks.txt,dorks.json,dorks2.txt,dorks3.txt,dorks-2023.txt,dork...
+  - dorks.txt,dorks.json,dorks2.txt,dorks3.txt,dorks-2023.txt, dorks-2026.txt, dork...
 
 ```
 

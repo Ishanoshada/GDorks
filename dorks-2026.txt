@@ -1,0 +1,1365 @@
+# GDorks 2026 Edition - Google Dorks for 2026 trends, CVE hunts & exposed AI infrastructure
+# Generated: 2026-12-23 | Dork count: 1336
+# Sections are marked with '#'. Copy any non-comment line into Google search.
+# Use responsibly and only on assets you are authorized to test.
+
+
+## 2026 CISA KEV & actively exploited CVEs (2026 + late 2025)
+"CVE-2026-142748" exploit
+"CVE-2026-142748" "proof of concept"
+"CVE-2026-142748" site:github.com
+"CVE-2026-20127" "proof of concept"
+"CVE-2026-20127" site:github.com
+inurl:CVE-2026-20127
+"CVE-2026-88771" site:github.com
+inurl:CVE-2026-88771
+"CVE-2026-88771" vulnerability
+inurl:CVE-2026-104935
+"CVE-2026-104935" vulnerability
+"CVE-2026-104935" filetype:pdf
+"CVE-2026-45659" vulnerability
+"CVE-2026-45659" filetype:pdf
+intitle:"CVE-2026-45659"
+"CVE-2026-24858" filetype:pdf
+intitle:"CVE-2026-24858"
+intext:"CVE-2026-24858" exploit
+intitle:"CVE-2026-20316"
+intext:"CVE-2026-20316" exploit
+"CVE-2026-20316" exploit
+intext:"CVE-2026-15410" exploit
+"CVE-2026-15410" exploit
+"CVE-2026-15410" "proof of concept"
+"CVE-2026-12569" exploit
+"CVE-2026-12569" "proof of concept"
+"CVE-2026-12569" site:github.com
+"CVE-2026-155117" "proof of concept"
+"CVE-2026-155117" site:github.com
+inurl:CVE-2026-155117
+"CVE-2026-40933" site:github.com
+inurl:CVE-2026-40933
+"CVE-2026-40933" vulnerability
+inurl:CVE-2026-59822
+"CVE-2026-59822" vulnerability
+"CVE-2026-59822" filetype:pdf
+"CVE-2026-42271" vulnerability
+"CVE-2026-42271" filetype:pdf
+intitle:"CVE-2026-42271"
+"CVE-2026-48710" filetype:pdf
+intitle:"CVE-2026-48710"
+intext:"CVE-2026-48710" exploit
+intitle:"CVE-2026-33032"
+intext:"CVE-2026-33032" exploit
+"CVE-2026-33032" exploit
+intext:"CVE-2025-55182" exploit
+"CVE-2025-55182" exploit
+"CVE-2025-55182" "proof of concept"
+"CVE-2025-66478" exploit
+"CVE-2025-66478" "proof of concept"
+"CVE-2025-66478" site:github.com
+"CVE-2025-14847" "proof of concept"
+"CVE-2025-14847" site:github.com
+inurl:CVE-2025-14847
+"CVE-2025-14733" site:github.com
+inurl:CVE-2025-14733
+"CVE-2025-14733" vulnerability
+inurl:CVE-2025-59374
+"CVE-2025-59374" vulnerability
+"CVE-2025-59374" filetype:pdf
+"CVE-2025-40602" vulnerability
+"CVE-2025-40602" filetype:pdf
+intitle:"CVE-2025-40602"
+"CVE-2025-20393" filetype:pdf
+intitle:"CVE-2025-20393"
+intext:"CVE-2025-20393" exploit
+intitle:"CVE-2025-59718"
+intext:"CVE-2025-59718" exploit
+"CVE-2025-59718" exploit
+intext:"CVE-2025-43529" exploit
+"CVE-2025-43529" exploit
+"CVE-2025-43529" "proof of concept"
+"CVE-2025-14611" exploit
+"CVE-2025-14611" "proof of concept"
+"CVE-2025-14611" site:github.com
+"CVE-2025-14174" "proof of concept"
+"CVE-2025-14174" site:github.com
+inurl:CVE-2025-14174
+"CVE-2025-58360" site:github.com
+inurl:CVE-2025-58360
+"CVE-2025-58360" vulnerability
+inurl:CVE-2025-62221
+"CVE-2025-62221" vulnerability
+"CVE-2025-62221" filetype:pdf
+"CVE-2025-61757" vulnerability
+"CVE-2025-61757" filetype:pdf
+intitle:"CVE-2025-61757"
+"CVE-2025-13223" filetype:pdf
+intitle:"CVE-2025-13223"
+intext:"CVE-2025-13223" exploit
+intitle:"CVE-2025-58034"
+intext:"CVE-2025-58034" exploit
+"CVE-2025-58034" exploit
+intext:"CVE-2025-64446" exploit
+"CVE-2025-64446" exploit
+"CVE-2025-64446" "proof of concept"
+"CVE-2025-9242" exploit
+"CVE-2025-9242" "proof of concept"
+"CVE-2025-9242" site:github.com
+"CVE-2025-12480" "proof of concept"
+"CVE-2025-12480" site:github.com
+inurl:CVE-2025-12480
+"CVE-2025-48703" site:github.com
+inurl:CVE-2025-48703
+"CVE-2025-48703" vulnerability
+inurl:CVE-2025-11371
+"CVE-2025-11371" vulnerability
+"CVE-2025-11371" filetype:pdf
+"CVE-2025-41244" vulnerability
+"CVE-2025-41244" filetype:pdf
+intitle:"CVE-2025-41244"
+"CVE-2025-24893" filetype:pdf
+intitle:"CVE-2025-24893"
+intext:"CVE-2025-24893" exploit
+intitle:"CVE-2025-59287"
+intext:"CVE-2025-59287" exploit
+"CVE-2025-59287" exploit
+intext:"CVE-2025-54236" exploit
+"CVE-2025-54236" exploit
+"CVE-2025-54236" "proof of concept"
+"CVE-2025-61884" exploit
+"CVE-2025-61884" "proof of concept"
+"CVE-2025-61884" site:github.com
+"CVE-2025-33073" "proof of concept"
+"CVE-2025-33073" site:github.com
+inurl:CVE-2025-33073
+"CVE-2025-54253" site:github.com
+inurl:CVE-2025-54253
+"CVE-2025-54253" vulnerability
+inurl:CVE-2025-27915
+"CVE-2025-27915" vulnerability
+"CVE-2025-27915" filetype:pdf
+"CVE-2025-61882" vulnerability
+"CVE-2025-61882" filetype:pdf
+intitle:"CVE-2025-61882"
+"CVE-2025-59689" filetype:pdf
+intitle:"CVE-2025-59689"
+intext:"CVE-2025-59689" exploit
+intitle:"CVE-2025-32463"
+intext:"CVE-2025-32463" exploit
+"CVE-2025-32463" exploit
+intext:"CVE-2025-20352" exploit
+"CVE-2025-20352" exploit
+"CVE-2025-20352" "proof of concept"
+"CVE-2025-10035" exploit
+"CVE-2025-10035" "proof of concept"
+"CVE-2025-10035" site:github.com
+"CVE-2025-20362" "proof of concept"
+"CVE-2025-20362" site:github.com
+inurl:CVE-2025-20362
+"CVE-2025-20333" site:github.com
+inurl:CVE-2025-20333
+"CVE-2025-20333" vulnerability
+inurl:CVE-2025-57819
+"CVE-2025-57819" vulnerability
+"CVE-2025-57819" filetype:pdf
+"CVE-2025-7775" vulnerability
+"CVE-2025-7775" filetype:pdf
+intitle:"CVE-2025-7775"
+"CVE-2025-48384" filetype:pdf
+intitle:"CVE-2025-48384"
+intext:"CVE-2025-48384" exploit
+intitle:"CVE-2024-8069"
+intext:"CVE-2024-8069" exploit
+"CVE-2024-8069" exploit
+intext:"CVE-2024-8068" exploit
+"CVE-2024-8068" exploit
+"CVE-2024-8068" "proof of concept"
+"CVE-2025-54948" exploit
+"CVE-2025-54948" "proof of concept"
+"CVE-2025-54948" site:github.com
+"CVE-2025-8876" "proof of concept"
+"CVE-2025-8876" site:github.com
+inurl:CVE-2025-8876
+"CVE-2025-8875" site:github.com
+inurl:CVE-2025-8875
+"CVE-2025-8875" vulnerability
+inurl:CVE-2025-8088
+"CVE-2025-8088" vulnerability
+"CVE-2025-8088" filetype:pdf
+"CVE-2025-20337" vulnerability
+"CVE-2025-20337" filetype:pdf
+intitle:"CVE-2025-20337"
+"CVE-2025-20281" filetype:pdf
+intitle:"CVE-2025-20281"
+intext:"CVE-2025-20281" exploit
+intitle:"CVE-2025-54309"
+intext:"CVE-2025-54309" exploit
+"CVE-2025-54309" exploit
+intext:"CVE-2025-49706" exploit
+"CVE-2025-49706" exploit
+"CVE-2025-49706" "proof of concept"
+"CVE-2025-49704" exploit
+"CVE-2025-49704" "proof of concept"
+"CVE-2025-49704" site:github.com
+"CVE-2025-53770" "proof of concept"
+"CVE-2025-53770" site:github.com
+inurl:CVE-2025-53770
+"CVE-2025-25257" site:github.com
+inurl:CVE-2025-25257
+"CVE-2025-25257" vulnerability
+inurl:CVE-2025-47812
+"CVE-2025-47812" vulnerability
+"CVE-2025-47812" filetype:pdf
+"CVE-2025-5777" vulnerability
+"CVE-2025-5777" filetype:pdf
+intitle:"CVE-2025-5777"
+"CVE-2025-6543" filetype:pdf
+intitle:"CVE-2025-6543"
+intext:"CVE-2025-6543" exploit
+intitle:"CVE-2025-31324"
+intext:"CVE-2025-31324" exploit
+"CVE-2025-31324" exploit
+intext:"CVE-2025-42999" exploit
+"CVE-2025-42999" exploit
+"CVE-2025-42999" "proof of concept"
+"CVE-2025-24813" exploit
+"CVE-2025-24813" "proof of concept"
+"CVE-2025-24813" site:github.com
+"CVE-2025-22457" "proof of concept"
+"CVE-2025-22457" site:github.com
+inurl:CVE-2025-22457
+"CVE-2025-31161" site:github.com
+inurl:CVE-2025-31161
+"CVE-2025-31161" vulnerability
+inurl:CVE-2025-29824
+"CVE-2025-29824" vulnerability
+"CVE-2025-29824" filetype:pdf
+"CVE-2025-24472" vulnerability
+"CVE-2025-24472" filetype:pdf
+intitle:"CVE-2025-24472"
+"CVE-2025-22224" filetype:pdf
+intitle:"CVE-2025-22224"
+intext:"CVE-2025-22224" exploit
+intitle:"CVE-2025-22225"
+intext:"CVE-2025-22225" exploit
+"CVE-2025-22225" exploit
+intext:"CVE-2025-22226" exploit
+"CVE-2025-22226" exploit
+"CVE-2025-22226" "proof of concept"
+"CVE-2025-0108" exploit
+"CVE-2025-0108" "proof of concept"
+"CVE-2025-0108" site:github.com
+"CVE-2025-0111" "proof of concept"
+"CVE-2025-0111" site:github.com
+inurl:CVE-2025-0111
+"CVE-2025-23209" site:github.com
+inurl:CVE-2025-23209
+"CVE-2025-23209" vulnerability
+inurl:CVE-2025-24054
+"CVE-2025-24054" vulnerability
+"CVE-2025-24054" filetype:pdf
+"CVE-2025-26633" vulnerability
+"CVE-2025-26633" filetype:pdf
+intitle:"CVE-2025-26633"
+"CVE-2025-24983" filetype:pdf
+intitle:"CVE-2025-24983"
+intext:"CVE-2025-24983" exploit
+intitle:"CVE-2025-24984"
+intext:"CVE-2025-24984" exploit
+"CVE-2025-24984" exploit
+intext:"CVE-2025-24985" exploit
+"CVE-2025-24985" exploit
+"CVE-2025-24985" "proof of concept"
+"CVE-2025-24991" exploit
+"CVE-2025-24991" "proof of concept"
+"CVE-2025-24991" site:github.com
+"CVE-2025-24993" "proof of concept"
+"CVE-2025-24993" site:github.com
+inurl:CVE-2025-24993
+"CVE-2025-21590" site:github.com
+inurl:CVE-2025-21590
+"CVE-2025-21590" vulnerability
+inurl:CVE-2025-24201
+"CVE-2025-24201" vulnerability
+"CVE-2025-24201" filetype:pdf
+"CVE-2025-2783" vulnerability
+"CVE-2025-2783" filetype:pdf
+intitle:"CVE-2025-2783"
+"CVE-2025-24016" filetype:pdf
+intitle:"CVE-2025-24016"
+intext:"CVE-2025-24016" exploit
+intitle:"CVE-2025-5419"
+intext:"CVE-2025-5419" exploit
+"CVE-2025-5419" exploit
+intext:"CVE-2025-62215" exploit
+"CVE-2025-62215" exploit
+"CVE-2025-62215" "proof of concept"
+"CVE-2025-21042" exploit
+"CVE-2025-21042" "proof of concept"
+"CVE-2025-21042" site:github.com
+"CVE-2025-48633" "proof of concept"
+"CVE-2025-48633" site:github.com
+inurl:CVE-2025-48633
+"CVE-2025-43300" site:github.com
+inurl:CVE-2025-43300
+"CVE-2025-43300" vulnerability
+inurl:CVE-2025-43200
+"CVE-2025-43200" vulnerability
+"CVE-2025-43200" filetype:pdf
+"CVE-2025-31200" vulnerability
+"CVE-2025-31200" filetype:pdf
+intitle:"CVE-2025-31200"
+"CVE-2025-31201" filetype:pdf
+intitle:"CVE-2025-31201"
+intext:"CVE-2025-31201" exploit
+intitle:"CVE-2025-30406"
+intext:"CVE-2025-30406" exploit
+"CVE-2025-30406" exploit
+intext:"CVE-2025-3928" exploit
+"CVE-2025-3928" exploit
+"CVE-2025-3928" "proof of concept"
+"CVE-2025-42599" exploit
+"CVE-2025-42599" "proof of concept"
+"CVE-2025-42599" site:github.com
+"CVE-2025-4632" "proof of concept"
+"CVE-2025-4632" site:github.com
+inurl:CVE-2025-4632
+"CVE-2024-1708" site:github.com
+inurl:CVE-2024-1708
+"CVE-2024-1708" vulnerability
+
+## Additional high-impact CVEs still hunted in 2026 (edge, enterprise, web)
+"CVE-2024-3400" exploit
+"CVE-2024-3400" "proof of concept"
+"CVE-2024-3094" "proof of concept"
+"CVE-2024-3094" site:github.com
+"CVE-2024-27198" site:github.com
+inurl:CVE-2024-27198
+inurl:CVE-2024-1709
+"CVE-2024-1709" vulnerability
+"CVE-2024-40711" vulnerability
+"CVE-2024-40711" filetype:pdf
+"CVE-2024-37085" filetype:pdf
+intitle:"CVE-2024-37085"
+intitle:"CVE-2024-38856"
+intext:"CVE-2024-38856" exploit
+intext:"CVE-2024-4577" exploit
+"CVE-2024-4577" exploit
+"CVE-2023-34362" exploit
+"CVE-2023-34362" "proof of concept"
+"CVE-2023-4966" "proof of concept"
+"CVE-2023-4966" site:github.com
+"CVE-2023-3519" site:github.com
+inurl:CVE-2023-3519
+inurl:CVE-2023-22527
+"CVE-2023-22527" vulnerability
+"CVE-2023-22515" vulnerability
+"CVE-2023-22515" filetype:pdf
+"CVE-2023-46604" filetype:pdf
+intitle:"CVE-2023-46604"
+intitle:"CVE-2023-0669"
+intext:"CVE-2023-0669" exploit
+intext:"CVE-2023-27350" exploit
+"CVE-2023-27350" exploit
+"CVE-2022-26134" exploit
+"CVE-2022-26134" "proof of concept"
+"CVE-2022-22965" "proof of concept"
+"CVE-2022-22965" site:github.com
+"CVE-2022-1388" site:github.com
+inurl:CVE-2022-1388
+inurl:CVE-2022-40684
+"CVE-2022-40684" vulnerability
+"CVE-2021-44228" vulnerability
+"CVE-2021-44228" filetype:pdf
+"CVE-2021-43798" filetype:pdf
+intitle:"CVE-2021-43798"
+intitle:"CVE-2021-26828"
+intext:"CVE-2021-26828" exploit
+intext:"CVE-2021-26829" exploit
+"CVE-2021-26829" exploit
+"CVE-2021-41773" exploit
+"CVE-2021-41773" "proof of concept"
+"CVE-2021-33909" "proof of concept"
+"CVE-2021-33909" site:github.com
+"CVE-2017-1000353" site:github.com
+inurl:CVE-2017-1000353
+
+## 2026 CVE / advisory reconnaissance by vendor & keyword
+inurl:cve-2026 advisory
+inurl:cve-2026 exploit
+inurl:cve-2026 poc
+inurl:cve-2026 "remote code execution"
+inurl:cve-2026 "authentication bypass"
+inurl:cve-2026 "privilege escalation"
+inurl:cve-2026 "sql injection"
+inurl:cve-2026 "path traversal"
+inurl:cve-2026 "deserialization"
+inurl:cve-2026 "server-side request forgery"
+inurl:cve-2026 "arbitrary file upload"
+inurl:cve-2026 "command injection"
+inurl:cve-2026 "information disclosure"
+intext:"CVE-2026" "CVSS" "exploit"
+intext:"CVE-2026" "vulnerable" "patch"
+"2026 CISA KEV" filetype:pdf
+"Known Exploited Vulnerabilities" 2026 filetype:csv
+intitle:"CISA" "Known Exploited Vulnerabilities" 2026
+inurl:github.com "CVE-2026" "exploit.py"
+inurl:github.com "CVE-2026" "nuclei"
+inurl:github.com "CVE-2026" "poc"
+inurl:github.com "CVE-2025" "nuclei template"
+inurl:github.com "CVE-2025" "exploit.py"
+intitle:"CVE-2026" intext:"Proof of Concept"
+"CVE-2026" "affects" "versions prior to"
+"React2Shell" exploit
+"React2Shell" CVE-2025-55182
+"React2Shell" "proof of concept"
+"React2Shell" site:github.com
+"CVE-2025-55182" next.js
+"CVE-2025-66478" next.js
+"CVE-2025-55182" "react-server-dom-webpack"
+"CVE-2025-55182" "react-server-dom-turbopack"
+"ToolShell" SharePoint exploit
+"CVE-2025-53770" "_layouts/15/ToolPane.aspx"
+"CVE-2025-49704" "_layouts/15/ToolPane.aspx"
+"CVE-2025-49706" "_layouts/15/ToolPane.aspx"
+"CitrixBleed 2" CVE-2025-5777
+"CitrixBleed" "/logon/LogonPoint/tmindex.html"
+"CVE-2025-5777" "Citrix Gateway"
+"CVE-2025-31324" "/developmentserver/metadatauploader"
+"CVE-2025-31324" "SAP NetWeaver" javaproxy
+"Gladinet" Triofox exploit
+"CVE-2025-14611" "CentreStack"
+"CVE-2025-11371" "Triofox"
+"CVE-2025-12480" "Triofox"
+"CVE-2025-30406" "CentreStack"
+"CrushFTP" CVE-2025-31161
+"CrushFTP" CVE-2025-54309
+"CrushFTP" "WebInterface/function"
+"GoAnywhere MFT" CVE-2025-10035
+"Wing FTP" CVE-2025-47812
+"FreePBX" CVE-2025-57819
+"CWE-502" 2025 2026 deserialization
+"CWE-94" "CVE-2026"
+"CWE-306" "CVE-2026"
+"CWE-89" "CVE-2026"
+"CVSS 9.8" "CVE-2026"
+"CVSS 10.0" "CVE-2026"
+"emergency directive" "CVE-2025" OR "CVE-2026"
+"BOD 26-04" CVE
+"ransomware" "CVE-2026" exploit
+"zero-day" "CVE-2026" "actively exploited"
+"proof-of-concept" "CVE-2026" github
+"weaponized" "CVE-2025" exploit
+"exploit chain" "CVE-2025" "CVE-2026"
+
+## AI / LLM infrastructure exposure (Ollama, vLLM, Open WebUI, Flowise, n8n, Dify, Langflow, RAGFlow, ComfyUI, LiteLLM)
+Ollama
+intitle:"Ollama"
+intext:"Ollama is running"
+inurl:11434
+inurl:/api/tags
+inurl:/api/generate
+inurl:/api/chat
+"Ollama" "api/tags" "models"
+"Ollama is running" -github.com
+"Ollama is running" site:duckdns.org
+"Ollama is running" inurl:11434
+intitle:"Ollama" intext:"models"
+vLLM
+intitle:"vLLM"
+intext:"vLLM" "OpenAI Compatible"
+inurl:/v1/models "vLLM"
+inurl:/v1/chat/completions "vLLM"
+intitle:"FastAPI" intext:"vLLM"
+intitle:"Swagger UI" intext:"vLLM"
+inurl:8000 "vLLM" "models"
+"vllm" "api_key" filetype:yaml
+"vllm" "tensor-parallel-size" filetype:yaml
+Open WebUI
+intitle:"Open WebUI"
+intitle:"Open WebUI" -github.com
+inurl:/api/v1/auths
+inurl:/auth "Open WebUI"
+inurl:/api/models "Open WebUI"
+intext:"Open WebUI" "sign in"
+"Open WebUI" "admin" filetype:env
+Flowise
+intitle:"Flowise"
+intitle:"Flowise - Build AI Apps"
+inurl:/api/v1/chatflows
+inurl:/api/v1/prediction
+inurl:/api/v1/tools
+intitle:"Flowise" inurl:3000
+"Flowise" "FLOWISE_USERNAME" filetype:env
+"CVE-2026-40933" Flowise
+n8n
+intitle:"n8n"
+intitle:"n8n.io"
+intext:"n8n:config:sentry"
+inurl:/rest/workflows
+inurl:/rest/login
+inurl:/workflow "n8n"
+inurl:/webhook-test
+inurl:/webhook-waiting
+"n8n" "N8N_ENCRYPTION_KEY" filetype:env
+"n8n" "N8N_API_KEY" site:github.com
+Dify
+intitle:"Dify"
+inurl:/console/api/setup
+inurl:/console/api/installed-apps
+inurl:/api/v1/completion-messages
+intext:"Dify" "workflow"
+"dify" "APP_SECRET_KEY" filetype:env
+"dify" "VECTOR_STORE" filetype:env
+Langflow
+intitle:"Langflow"
+inurl:/api/v1/run
+inurl:/api/v1/flows
+inurl:/lf/ "Langflow"
+"Langflow" "LANGFLOW_API_KEY"
+"langflow.db" "Flow"
+RAGFlow
+intitle:"RAGFlow"
+inurl:/api/v1/datasets
+intext:"RAGFlow" "Knowledge"
+"ragflow" "MYSQL_PASSWORD" filetype:env
+ComfyUI
+intitle:"ComfyUI"
+inurl:/api/prompt
+inurl:/api/history
+inurl:/view?filename=
+inurl:/upload/image
+"ComfyUI" "extra_model_paths.yaml"
+Gradio
+intitle:"Gradio"
+inurl:/gradio_api/
+inurl:/run/predict
+intitle:"Gradio" inurl:7860
+"gradio" "queue" inurl:7860
+LocalAI
+intitle:"LocalAI"
+inurl:/v1/models "LocalAI"
+"LocalAI" "OPENAI_API_KEY" filetype:env
+llama.cpp
+intitle:"llama.cpp"
+inurl:8080 "llama.cpp"
+intitle:"llama.cpp" "slots"
+intext:"llama.cpp" "completion"
+Xinference
+intitle:"Xinference"
+inurl:/v1/models "Xinference"
+"Xinference" "XINFERENCE_HOME"
+LiteLLM
+intitle:"LiteLLM"
+intitle:"LiteLLM API - Swagger UI"
+inurl:/ui "LiteLLM"
+inurl:/v1/models "LiteLLM"
+inurl:/model/info
+inurl:/key/generate
+"LiteLLM" "LITELLM_MASTER_KEY" filetype:env
+"LiteLLM" "CVE-2026-59822"
+"LiteLLM" "CVE-2026-42271"
+"LiteLLM" "/mcp" "tools"
+AnythingLLM
+intitle:"AnythingLLM"
+inurl:/api/v1/workspace
+"AnythingLLM" "STORAGE_DIR"
+LibreChat
+intitle:"LibreChat"
+inurl:/api/auth/login "LibreChat"
+"LibreChat" "OPENAI_API_KEY"
+MLflow
+intitle:"MLflow"
+inurl:/api/2.0/mlflow/experiments
+inurl:/mlflow/ "Experiments"
+"MLflow" "backend-store-uri"
+Jupyter
+intitle:"Jupyter Notebook"
+intitle:"JupyterLab"
+inurl:/tree "Jupyter"
+inurl:/api/kernels
+inurl:/lab/tree/
+"Jupyter Notebook" -"Sign Up" -"Log In"
+TensorFlow Serving
+intitle:"TensorFlow Serving"
+inurl:/v1/models "TensorFlow"
+Triton Inference Server
+intitle:"Triton Inference Server"
+inurl:/v2/models
+Kubeflow
+intitle:"Kubeflow"
+inurl:/pipeline/ "Kubeflow"
+Ray
+intitle:"Ray Dashboard"
+inurl:/#/jobs "Ray"
+"Ray Dashboard" inurl:8265
+Apache Airflow
+intitle:"Airflow"
+inurl:/admin/airflow/
+inurl:/dags "Airflow"
+"Airflow" "fernet_key" filetype:py
+Vector databases
+intitle:"Attu"
+intitle:"Milvus"
+inurl:/v2/vectordb/
+intitle:"Weaviate"
+inurl:/v1/schema "Weaviate"
+inurl:/v1/objects "Weaviate"
+inurl:/api/v1/collections "Qdrant"
+inurl:6333/dashboard "Qdrant"
+inurl:/api/v1/heartbeat "Chroma"
+"chroma" "CHROMA_SERVER_AUTH"
+Weights & Biases
+inurl:/wandb/ "runs"
+intitle:"Weights & Biases"
+Label Studio
+intitle:"Label Studio"
+inurl:/api/projects "Label Studio"
+
+## MCP servers & AI agent config leaks (2026 emerging attack surface)
+"Model Context Protocol" "tools" intitle:index
+"Model Context Protocol" inurl:sse
+"Model Context Protocol" inurl:mcp
+"mcp" "tools/list" inurl:/
+"mcp" "initialize" inurl:/
+inurl:/sse "MCP"
+inurl:/mcp "server"
+inurl:/messages "MCP"
+intitle:"MCP" "Tools"
+intitle:"MCP Server"
+intext:"mcpServers" inurl:.json
+intext:"@modelcontextprotocol/sdk"
+intext:"fastmcp" "mcp.run"
+site:github.com "mcpServers" "apiKey"
+site:github.com "mcpServers" "OPENAI_API_KEY"
+site:github.com "mcpServers" "ANTHROPIC_API_KEY"
+site:github.com "mcpServers" "GITHUB_TOKEN"
+site:github.com "mcpServers" "AWS_SECRET_ACCESS_KEY"
+site:github.com "mcpServers" "DATABASE_URL"
+site:github.com "mcpServers" "SUPABASE"
+site:github.com "mcpServers" "STRIPE"
+site:github.com path:.cursor/mcp.json
+site:github.com path:.cursor/mcp.json "env"
+site:github.com "claude_desktop_config.json" "command"
+site:github.com "claude_desktop_config.json" "API_KEY"
+site:github.com path:.vscode/mcp.json
+site:github.com path:.windsurf/mcp.json
+site:github.com "cline_mcp_settings.json"
+site:github.com "mcp.json" "apiKey"
+site:github.com "mcp.json" "token"
+site:github.com "mcpServers" "args" "npx"
+site:github.com "mcpServers" "docker" "env"
+site:github.com "fastmcp" "api_key"
+site:github.com "fastmcp" "Deployment"
+site:github.com "modelcontextprotocol" "server.py"
+site:github.com "modelcontextprotocol" "index.ts"
+site:gist.github.com "mcpServers" "API_KEY"
+site:gist.github.com "claude_desktop_config.json"
+site:gitlab.com "mcpServers" "apiKey"
+"mcp.json" "apiKey" -site:github.com
+"mcpServers" "OPENAI_API_KEY" -site:github.com
+"claude_desktop_config.json" "sk-" -site:github.com
+inurl:mcp "Bearer" "tools"
+inurl:mcp "api_key"
+"OpenClaw" "api/v1"
+intitle:"Clawdbot"
+intitle:"OpenClaw"
+inurl:18789 "api/v1"
+"Nginx UI" "CVE-2026-33032"
+"CVE-2026-33032" "Nginx UI"
+"@modelcontextprotocol/server-filesystem" "roots"
+"@modelcontextprotocol/server-github" "GITHUB_PERSONAL_ACCESS_TOKEN"
+"@modelcontextprotocol/server-postgres" "postgresql://"
+"@modelcontextprotocol/server-slack" "SLACK_BOT_TOKEN"
+"@modelcontextprotocol/server-brave-search" "BRAVE_API_KEY"
+"@modelcontextprotocol/server-puppeteer" "launch"
+
+## AI-era secrets & API key leaks (GitHub, GitLab, gists, paste sites)
+site:github.com "sk-proj-" -test
+site:github.com "sk-ant-api03-" -test
+site:github.com "sk-or-v1-" -test
+site:github.com "hf_" "huggingface" -test
+site:github.com "AIzaSy" "gemini" -test
+site:github.com "AIzaSy" "maps" -test
+site:github.com "gsk_" "groq" -test
+site:github.com "xai-" "XAI_API_KEY"
+site:github.com "r8_" "replicate"
+site:github.com "ghp_" -test
+site:github.com "github_pat_" -test
+site:github.com "xoxb-" -test
+site:github.com "xoxp-" -test
+site:github.com "xapp-" -test
+site:github.com "AKIA" "aws_secret_access_key"
+site:github.com "aws_secret_access_key" "=" -test
+site:github.com "ASIA" "aws_access_key_id"
+site:github.com "AZURE_OPENAI_API_KEY"
+site:github.com "ANTHROPIC_API_KEY" "=" -test
+site:github.com "OPENAI_API_KEY" "=" -test
+site:github.com "GOOGLE_API_KEY" "=" -test
+site:github.com "MISTRAL_API_KEY"
+site:github.com "COHERE_API_KEY"
+site:github.com "DEEPSEEK_API_KEY"
+site:github.com "DASHSCOPE_API_KEY"
+site:github.com "GEMINI_API_KEY"
+site:github.com "ELEVENLABS_API_KEY"
+site:github.com "LANGFUSE_SECRET_KEY"
+site:github.com "PINECONE_API_KEY"
+site:github.com "WEAVIATE_API_KEY"
+site:github.com "SUPABASE_SERVICE_ROLE_KEY"
+site:github.com "STRIPE_SECRET_KEY" "sk_live_"
+site:github.com "NPM_TOKEN" "=" -test
+site:github.com "PYPI_TOKEN"
+site:github.com "DOCKER_PASSWORD"
+site:github.com "DOCKER_AUTH_CONFIG"
+site:github.com "KUBECONFIG" "BEGIN CERTIFICATE"
+site:github.com "VAULT_TOKEN"
+site:github.com "SLACK_WEBHOOK_URL" "hooks.slack.com"
+site:github.com "DISCORD_WEBHOOK" "discord.com/api/webhooks"
+site:github.com "TELEGRAM_BOT_TOKEN"
+site:github.com "TWILIO_AUTH_TOKEN"
+site:github.com "SENDGRID_API_KEY"
+site:github.com "CLOUDFLARE_API_TOKEN"
+site:github.com "VERCEL_TOKEN"
+site:github.com "NETLIFY_AUTH_TOKEN"
+site:github.com "DATABASE_URL" "postgres://" -test
+site:github.com "DATABASE_URL" "mysql://" -test
+site:github.com "REDIS_URL" "redis://" -test
+site:github.com "MONGODB_URI" "mongodb+srv://"
+site:gist.github.com "OPENAI_API_KEY"
+site:gist.github.com "sk-proj-"
+site:gist.github.com "AWS_SECRET_ACCESS_KEY"
+site:gitlab.com "OPENAI_API_KEY"
+site:pastebin.com "OPENAI_API_KEY"
+site:pastebin.com "sk-proj-"
+site:pastebin.com "AWS_SECRET_ACCESS_KEY"
+intitle:"Index of" ".env"
+intitle:"Index of" ".env.local"
+intitle:"Index of" ".env.production"
+intitle:"Index of" ".env.bak"
+intitle:"Index of" "credentials.json"
+intitle:"Index of" "service-account.json"
+intitle:"Index of" "id_rsa"
+intitle:"Index of" "id_ed25519"
+intitle:"Index of" ".pem"
+filetype:env "OPENAI_API_KEY"
+filetype:env "ANTHROPIC_API_KEY"
+filetype:env "AWS_SECRET_ACCESS_KEY"
+filetype:env "GEMINI_API_KEY"
+filetype:env "DATABASE_URL"
+filetype:env "STRIPE_SECRET_KEY"
+filetype:env "SUPABASE_SERVICE_ROLE_KEY"
+filetype:env "LITELLM_MASTER_KEY"
+filetype:env "N8N_ENCRYPTION_KEY"
+filetype:env "FLOWISE_SECRETKEY_OVERWRITE"
+filetype:yaml "api_key:" "openai"
+filetype:yml "OPENAI_API_KEY"
+filetype:json "type": "service_account"
+filetype:json "private_key" "client_email"
+filetype:json "sk-proj-"
+filetype:log "Authorization: Bearer"
+filetype:log "api_key="
+filetype:sql "INSERT INTO" "api_keys"
+inurl:/api-keys "OpenAI"
+inurl:/settings/api "API Keys"
+
+## Cloud, Kubernetes, Docker, CI/CD & data store exposure (2026)
+Kubernetes & containers
+intitle:"Kubernetes Dashboard"
+intitle:"Kubernetes Dashboard" inurl:/#!/overview
+inurl:/api/v1/namespaces "pods"
+inurl:/api/v1/namespaces "secrets"
+inurl:10250/pods "kubelet"
+inurl:10250/run "kubelet"
+intitle:"etcd" inurl:2379
+inurl:/v2/keys "etcd"
+intitle:"Argo CD"
+intitle:"Argo CD" "Sign in"
+inurl:/applications "Argo CD"
+intitle:"Rancher"
+inurl:/dashboard/ "Rancher"
+intitle:"Kubernetes" "client-certificate"
+intitle:"Kubernetes" "token"
+inurl:/api/v1/pods "kind"
+"kubeconfig" "client-key-data" filetype:yaml
+"kubeconfig" "client-key-data" filetype:json
+Docker & container registries
+inurl:2375/containers/json
+intitle:"Docker" "containers"
+inurl:2375/images/json
+intitle:"Portainer"
+inurl:/api/endpoints "Portainer"
+intitle:"Harbor" "Projects"
+intitle:"Sonatype Nexus Repository Manager"
+inurl:/service/rest/v1/repositories
+intitle:"JFrog"
+inurl:/artifactory/webapp/
+intitle:"Registry" "Repositories" Docker
+CI/CD & source hosts
+intitle:"Dashboard [Jenkins]"
+inurl:/job/ "Jenkins"
+inurl:/script "Jenkins"
+inurl:/manage "Jenkins"
+intitle:"GitLab"
+inurl:/users/sign_in "GitLab"
+inurl:/-/snippets "GitLab"
+intitle:"Gitea"
+intitle:"Gogs"
+intitle:"TeamCity"
+intitle:"Drone" "Repositories"
+intitle:"Travis CI"
+intitle:"Buildbot"
+inurl:/blue/organizations/ "Jenkins"
+Monitoring & observability
+intitle:"Grafana"
+intitle:"Grafana" inurl:/login
+inurl:/api/dashboards/home "Grafana"
+inurl:/d/ "Grafana" "Dashboard"
+intitle:"Prometheus Time Series Collection and Processing Server"
+inurl:/graph "Prometheus"
+inurl:/targets "Prometheus"
+inurl:/api/v1/query "Prometheus"
+intitle:"Alertmanager"
+intitle:"Kibana"
+intext:"You know, for search" "Kibana"
+inurl:/app/kibana "Kibana"
+intitle:"Kibana" inurl:/status
+intitle:"Elasticsearch" "cluster_name"
+inurl:9200/_cat/indices
+inurl:9200/_cluster/health
+intitle:"Graylog"
+intitle:"Jaeger UI"
+intitle:"Tempo" "Grafana"
+intitle:"OpenTelemetry"
+intitle:"Sentry" "Issues"
+intitle:"Netdata"
+inurl:19999 "Netdata"
+intitle:"Zabbix"
+inurl:/zabbix.php "Zabbix"
+intitle:"Nagios"
+intitle:"Cacti"
+Databases & message brokers
+intitle:"phpMyAdmin"
+inurl:/phpmyadmin/ "phpMyAdmin"
+intitle:"Adminer"
+inurl:/adminer.php
+intitle:"Mongo Express"
+intitle:"MongoDB" "db.stats()"
+inurl:28017 "MongoDB"
+intitle:"CouchDB" "Welcome"
+inurl:5984/_utils/
+intitle:"Redis" "Redis Commander"
+inurl:6379 "redis_version"
+intitle:"Memcached" "stats"
+intitle:"RabbitMQ Management"
+inurl:15672 "Overview"
+intitle:"Kafka" "Topics"
+intitle:"AKHQ" "Kafka"
+intitle:"ClickHouse"
+intext:"ClickHouse" "default" inurl:8123
+inurl:8123/play "ClickHouse"
+intitle:"MinIO"
+intitle:"MinIO Console"
+inurl:9000/minio/health/live
+intitle:"Cassandra" "Cluster"
+intitle:"Neo4j"
+inurl:7474/browser/ "Neo4j"
+intitle:"InfluxDB"
+inurl:8086 "InfluxDB"
+intitle:"QuestDB"
+intitle:"TimescaleDB"
+intitle:"Supabase" "Table Editor"
+inurl:/rest/v1/ "Supabase"
+inurl:/auth/v1/settings "Supabase"
+intitle:"Firebase" "Database"
+inurl:firebaseio.com/.json
+site:firebasestorage.googleapis.com
+Secrets & config managers
+intitle:"HashiCorp Vault"
+inurl:8200/ui/vault/ "Vault"
+inurl:/v1/sys/health "Vault"
+intitle:"Consul" "Services"
+inurl:8500/ui/ "Consul"
+intitle:"Nomad" "Jobs"
+inurl:4646/ui/ "Nomad"
+intitle:"Traefik" "Dashboard"
+inurl:/dashboard/ "Traefik"
+
+## Cloud storage & SaaS exposure (AWS, GCP, Azure, Vercel, Netlify, Supabase)
+site:s3.amazonaws.com "index of"
+site:s3.amazonaws.com filetype:log
+site:s3.amazonaws.com filetype:sql
+site:s3.amazonaws.com filetype:env
+site:s3.amazonaws.com filetype:json "secret"
+site:s3.amazonaws.com "backup"
+site:s3.amazonaws.com "private_key"
+inurl:s3.amazonaws.com "X-Amz-Signature"
+inurl:s3.amazonaws.com ".env"
+inurl:s3.amazonaws.com "config"
+intitle:"Index of /" "s3.amazonaws.com"
+site:amazonaws.com "AKIA"
+site:amazonaws.com filetype:log intext:password
+site:amazonaws.com "elasticbeanstalk" "environment"
+site:storage.googleapis.com filetype:sql
+site:storage.googleapis.com filetype:pdf "confidential"
+site:storage.googleapis.com "backup"
+site:blob.core.windows.net filetype:pdf
+site:blob.core.windows.net filetype:xlsx
+site:blob.core.windows.net filetype:json "connectionString"
+site:blob.core.windows.net "backup"
+inurl:169.254.169.254
+intext:"169.254.169.254/latest/meta-data"
+intext:"metadata.google.internal"
+inurl:metadata.google.internal/computeMetadata
+"X-aws-ec2-metadata-token" filetype:txt
+"iam/security-credentials" intext:169.254.169.254
+inurl:.vercel.app "source"
+inurl:.vercel.app "api"
+inurl:.netlify.app "admin"
+inurl:.pages.dev "admin"
+inurl:.workers.dev "api"
+inurl:supabase.co "anon"
+inurl:supabase.co/rest/v1/
+inurl:supabase.co/storage/v1/object/public/
+inurl:firebaseio.com ".json"
+inurl:firebasedatabase.app ".json"
+intitle:"Index of" "google-drive"
+site:docs.google.com/spreadsheets "password"
+site:docs.google.com/document "confidential"
+site:drive.google.com "credentials"
+site:pastebin.com "password"
+site:pastebin.com "api_key"
+site:pastebin.com "ssh-rsa"
+site:gist.github.com "password"
+site:gist.github.com "ssh-rsa"
+site:trello.com "password"
+site:notion.site "api_key"
+site:atlassian.net "password"
+intitle:"Terraform State"
+filetype:tfstate "password"
+filetype:tfstate "secret"
+filetype:tfvars "access_key"
+filetype:tfvars "secret_key"
+inurl:terraform.tfstate
+inurl:.terraform/terraform.tfstate
+inurl:backend.tf "bucket"
+filetype:yaml "kind: Secret" "data:"
+filetype:yaml "kind: ConfigMap" "password"
+filetype:yml "AWS_SECRET_ACCESS_KEY"
+filetype:json "access_token" "refresh_token"
+filetype:json "private_key_id"
+filetype:pem "PRIVATE KEY"
+filetype:ppk "PuTTY-User-Key-File"
+filetype:ovpn "client" "remote"
+
+## Edge gateways, VPN, firewalls & enterprise appliances (2025-2026 top targets)
+Citrix NetScaler / Gateway
+intitle:"Citrix Gateway"
+inurl:/Citrix/StoreWeb/
+inurl:logon/LogonPoint
+inurl:/vpn/index.html
+intitle:"NetScaler"
+intext:"Citrix Gateway" "login"
+inurl:/Citrix/StoreAuth/
+inurl:/nf/auth/getAuthenticationToken
+Fortinet
+intitle:"FortiGate"
+inurl:/login?redir=/
+intitle:"FortiWeb"
+intitle:"FortiManager"
+intitle:"FortiAnalyzer"
+intitle:"FortiProxy"
+inurl:/remote/login?lang=en
+inurl:/probe.bin
+intext:"FortiGate" "SSL-VPN"
+Ivanti / Pulse
+intitle:"Ivanti Connect Secure"
+inurl:/dana-na/auth/url_default/welcome.cgi
+intitle:"Pulse Secure"
+inurl:/dana-na/auth/url_6/welcome.cgi
+intitle:"Ivanti" "Gateway"
+inurl:/dana/home/index.cgi
+Palo Alto Networks
+intitle:"GlobalProtect Portal"
+inurl:/global-protect/login.esp
+intitle:"PAN-OS" "login"
+inurl:/php/login.php "PAN-OS"
+intext:"Palo Alto Networks" "GlobalProtect"
+Cisco
+intitle:"Cisco ASA"
+inurl:/+CSCOE+/logon.html
+intitle:"Cisco SD-WAN"
+inurl:/webui/j_security_check
+intitle:"Cisco Firepower"
+inurl:/api/v1/tokens "Cisco"
+intitle:"Cisco" "AnyConnect"
+inurl:/+webvpn+/
+SonicWall
+intitle:"SonicWall"
+inurl:/cgi-bin/welcome
+intitle:"SonicWall SMA"
+inurl:/SMA/ "login"
+WatchGuard
+intitle:"WatchGuard"
+inurl:/auth/login "WatchGuard"
+intitle:"Firebox" "login"
+VMware / Broadcom
+intitle:"VMware vCenter Server"
+inurl:/vsphere-client/
+intitle:"VMware ESXi"
+inurl:/ui/login "VMware"
+inurl:/ui/ "vCenter"
+intitle:"VMware Horizon"
+inurl:/portal/webclient/ "VMware"
+intitle:"vRealize"
+intext:"VMware Aria Operations"
+Microsoft enterprise
+inurl:/_layouts/15/ "SharePoint"
+inurl:/_layouts/15/ToolPane.aspx
+inurl:/_vti_bin/ "SharePoint"
+inurl:/_windows/default.aspx "SharePoint"
+intitle:"Outlook Web App"
+inurl:/owa/auth/logon.aspx
+inurl:/ecp/ "Exchange"
+intitle:"Exchange Admin Center"
+inurl:/autodiscover/autodiscover.xml
+intitle:"Windows Server Update Services"
+inurl:/WSUSAdministration/
+SAP
+intitle:"SAP NetWeaver"
+inurl:/sap/bc/gui/sap/its/webgui
+inurl:/developmentserver/metadatauploader
+intitle:"SAP" "Logon"
+inurl:/sap/public/info
+inurl:/irj/portal "SAP"
+Oracle
+intitle:"Oracle E-Business Suite"
+inurl:/OA_HTML/
+inurl:/forms/lservlet
+intitle:"Oracle Fusion" "login"
+inurl:/xmlpserver/ "Oracle"
+Mitel
+intitle:"MiCollab"
+inurl:/portal/ "MiCollab"
+intitle:"Mitel" "login"
+inurl:/ucs/micollab/
+Zimbra
+intitle:"Zimbra"
+inurl:/zimbra/ "Zimbra"
+intext:"Zimbra Collaboration Suite"
+inurl:/zimbraAdmin/
+ConnectWise / remote support
+intitle:"ScreenConnect"
+inurl:/HostedResources/ "ScreenConnect"
+inurl:/Tools/ "ScreenConnect"
+intitle:"ConnectWise"
+GoAnywhere / MFT / FTP
+intitle:"GoAnywhere"
+inurl:/goanywhere/ "login"
+intitle:"CrushFTP"
+inurl:/WebInterface/function/
+intitle:"Wing FTP Server"
+inurl:/wftpserver/
+intitle:"FileZilla Server"
+intitle:"Gladinet"
+inurl:/CentreStack/
+inurl:/Triofox/
+intitle:"XWiki"
+inurl:/xwiki/bin/login/
+intitle:"Kentico"
+intitle:"Control Web Panel"
+inurl:/cwp/ "login"
+inurl:/cwpadmin/
+intitle:"LibreNMS"
+inurl:/librenms/ "login"
+intitle:"Nagios XI"
+inurl:/nagiosxi/ "login"
+
+## Modern web frameworks & app stacks (Next.js/React2Shell, Laravel, Spring Boot, WordPress, Drupal, Magento, GraphQL)
+Next.js / React (React2Shell 2025-2026)
+inurl:/_next/static/
+intitle:"Next.js"
+inurl:/server-reference-manifest.json
+inurl:/__nextjs_original-stack-frame
+inurl:/_next/image?url=
+intitle:"Next.js" inurl:/api/
+intext:"__NEXT_DATA__"
+intext:"react-server-dom-webpack"
+intext:"react-server-dom-turbopack"
+inurl:/_rsc=
+inurl:/flight
+intitle:"Build Error" "Next.js"
+inurl:/.next/static/
+inurl:/_next/static/chunks/
+"Next.js" "x-nextjs-cache"
+"x-nextjs" inurl:/api
+Laravel / PHP
+inurl:/_ignition/execute-solution
+inurl:/telescope
+inurl:/telescope/requests
+inurl:/horizon
+inurl:/.env "APP_KEY="
+intitle:"Whoops" "Laravel"
+intext:"Whoops, looks like something went wrong"
+inurl:/storage/logs/laravel.log
+inurl:/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+inurl:/_debugbar/open
+inurl:/livewire/message/
+intitle:"Ignition" "Laravel"
+Spring Boot / Java
+intitle:"Whitelabel Error Page"
+inurl:/actuator
+inurl:/actuator/env
+inurl:/actuator/heapdump
+inurl:/actuator/gateway/routes
+inurl:/actuator/mappings
+inurl:/actuator/health
+inurl:/actuator/jolokia
+inurl:/jolokia/list
+inurl:/swagger-ui.html
+inurl:/v3/api-docs
+inurl:/v2/api-docs
+inurl:/h2-console
+inurl:/j_security_check "JBoss"
+intitle:"Apache Tomcat"
+inurl:/manager/html "Tomcat"
+inurl:/host-manager/html
+intitle:"Tomcat" "Manager App"
+Apache Struts / OFBiz
+intitle:"Welcome to the Apache Struts"
+inurl:/struts2-showcase/
+inurl:/webtools/control/main "OFBiz"
+inurl:/accounting/control/main "OFBiz"
+WordPress
+inurl:/wp-content/plugins/
+inurl:/wp-content/uploads/
+inurl:/wp-json/wp/v2/users
+inurl:/xmlrpc.php
+inurl:/wp-config.php.bak
+inurl:/wp-config.php.save
+inurl:/wp-config.php~
+inurl:/wp-login.php
+inurl:/wp-admin/setup-config.php
+inurl:/wp-content/debug.log
+inurl:/wp-content/plugins/contact-form-7/
+inurl:/wp-content/plugins/elementor/
+inurl:/wp-content/plugins/woocommerce/
+inurl:/wp-content/plugins/wordfence/
+inurl:/wp-content/plugins/revslider/
+inurl:/wp-content/plugins/wp-file-manager/
+inurl:/wp-content/plugins/duplicator/
+inurl:/wp-content/plugins/all-in-one-wp-migration/
+inurl:/wp-content/plugins/ultimate-member/
+inurl:/wp-content/plugins/learnpress/
+inurl:/wp-content/plugins/litespeed-cache/
+inurl:/wp-content/plugins/wpforms-lite/
+inurl:/wp-content/plugins/yoast-seo/
+inurl:/wp-content/plugins/rank-math/
+intitle:"Index of" "/wp-content/plugins/"
+Drupal / Joomla / Magento / CMS
+intitle:"Drupal"
+inurl:/CHANGELOG.txt "Drupal"
+inurl:/user/login "Drupal"
+inurl:/core/CHANGELOG.txt
+inurl:/administrator/index.php
+inurl:/configuration.php
+inurl:/administrator/ "Joomla"
+intext:"Magento" inurl:/admin_1
+inurl:/downloader/ "Magento"
+inurl:/rest/V1/ "Magento"
+inurl:/graphql "Magento"
+intitle:"Magento" "Admin"
+intitle:"Ghost" "Sign in"
+inurl:/ghost/api/
+intitle:"Craft CMS"
+inurl:/admin/login "Craft"
+intitle:"Concrete CMS"
+intitle:"TYPO3"
+inurl:/typo3/ "login"
+Django / Rails / Node / GraphQL / APIs
+intitle:"Django" "admin"
+inurl:/admin/login/?next=/
+intext:"csrfmiddlewaretoken"
+inurl:/__debug__/
+inurl:/rails/info/routes
+inurl:/rails/info/properties
+intext:"Ruby on Rails" "ActiveRecord"
+inurl:/debug/vars "Go"
+inurl:/debug/pprof/
+intitle:"Node.js" "Express"
+inurl:/graphql
+inurl:/graphiql
+inurl:/playground "GraphQL"
+inurl:/api/graphql
+inurl:/voyager "GraphQL"
+intitle:"Swagger UI"
+intitle:"ReDoc"
+inurl:/swagger.json
+inurl:/openapi.json
+inurl:/api-docs
+inurl:/swagger-resources
+inurl:/api/v1/docs
+inurl:/phpinfo.php
+intitle:"phpinfo()"
+inurl:/server-status "Apache"
+intitle:"Apache2 Ubuntu Default Page"
+intitle:"Test Page for the Nginx HTTP Server"
+intitle:"IIS Windows Server"
+
+## Backups, configs, open directories & source-code leaks (evergreen 2026)
+intitle:"Index of /"
+intitle:"Index of /admin"
+intitle:"Index of /backup"
+intitle:"Index of /backups"
+intitle:"Index of /config"
+intitle:"Index of /db"
+intitle:"Index of /database"
+intitle:"Index of /logs"
+intitle:"Index of /private"
+intitle:"Index of /secrets"
+intitle:"Index of /src"
+intitle:"Index of /uploads"
+intitle:"Index of /files"
+intitle:"Index of /old"
+intitle:"Index of /tmp"
+intitle:"Index of" ".git"
+intitle:"Index of" ".svn"
+intitle:"Index of" ".DS_Store"
+intitle:"Index of" "config.php"
+intitle:"Index of" "web.config"
+intitle:"Index of" "database.sql"
+intitle:"Index of" "dump.sql"
+intitle:"Index of" "backup.zip"
+intitle:"Index of" "backup.tar.gz"
+intitle:"Index of" "*.log"
+intitle:"Index of" "passwd"
+intitle:"Index of" "shadow"
+intitle:"Index of" "*.pem"
+inurl:/.git/config
+inurl:/.git/HEAD
+inurl:/.git/index
+inurl:/.git/logs/HEAD
+inurl:/.svn/entries
+inurl:/.hg/requires
+inurl:/.DS_Store
+inurl:/.env
+inurl:/.env.local
+inurl:/.env.production
+inurl:/.env.development
+inurl:/.env.staging
+inurl:/.env.backup
+inurl:/backup.sql
+inurl:/backup.zip
+inurl:/backup.tar.gz
+inurl:/www.zip
+inurl:/site.zip
+inurl:/web.zip
+inurl:/db.sql
+inurl:/dump.sql
+inurl:/database.sql
+inurl:/db_backup.sql
+inurl:/config.php.bak
+inurl:/config.php.old
+inurl:/config.php~
+inurl:/config.yml.bak
+inurl:/web.config.bak
+inurl:/web.config.old
+inurl:/settings.py.bak
+inurl:/application.properties.bak
+inurl:/docker-compose.yml.bak
+inurl:/.docker/config.json
+inurl:/Dockerfile.bak
+inurl:/docker-compose.yml
+inurl:/compose.yaml
+filetype:sql "INSERT INTO" "users" "password"
+filetype:sql "CREATE TABLE" "users"
+filetype:sql "-- MySQL dump"
+filetype:sql "-- PostgreSQL database dump"
+filetype:sql "admin" "password" "email"
+filetype:bak "password"
+filetype:old "password"
+filetype:log "password="
+filetype:log "token="
+filetype:log "Authorization:"
+filetype:conf "password"
+filetype:cfg "password"
+filetype:ini "password"
+filetype:properties "password"
+filetype:xml "password"
+filetype:json "password"
+filetype:txt "password"
+filetype:env "DB_PASSWORD"
+filetype:env "SECRET_KEY"
+filetype:env "JWT_SECRET"
+filetype:env "MAIL_PASSWORD"
+filetype:env "REDIS_PASSWORD"
+filetype:rdp "full address"
+filetype:ovpn "remote"
+filetype:mobileconfig "PayloadType"
+filetype:reg "password"
+filetype:ppk "Private Lines"
+
+## 2026 AI supply-chain, dev-tool & misc trend dorks
+site:github.com "postinstall" "curl" "package.json"
+site:github.com "preinstall" "wget" "package.json"
+site:github.com "postinstall" "base64" "package.json"
+site:github.com "requirements.txt" "git+https://"
+site:github.com "package.json" "NPM_TOKEN"
+site:github.com "Dockerfile" "ENV" "SECRET"
+site:github.com "docker-compose" "OPENAI_API_KEY"
+site:github.com "docker-compose" "AWS_SECRET_ACCESS_KEY"
+site:github.com "serverless.yml" "environment" "SECRET"
+site:github.com "terraform" "access_key" "secret_key"
+site:github.com "github/workflows" "secrets" "echo"
+site:github.com ".github/workflows" "pull_request_target"
+site:github.com "actions/checkout" "persist-credentials"
+site:github.com "pypi" "twine" "password"
+site:github.com "npm publish" "--token"
+site:github.com "eval(" "user_input" "python"
+site:github.com "subprocess" "shell=True" "user"
+site:github.com "pickle.loads" "request"
+site:github.com "yaml.load" "request"
+site:github.com "verify=False" "requests"
+site:github.com "0.0.0.0" "debug=True" "flask"
+site:github.com "AllowAnyOrigin" "cors"
+site:github.com "Access-Control-Allow-Origin: *"
+site:github.com "BEGIN RSA PRIVATE KEY"
+site:github.com "BEGIN OPENSSH PRIVATE KEY"
+site:github.com "xoxb-" "slack"
+site:gitlab.com "BEGIN RSA PRIVATE KEY"
+site:gist.github.com "BEGIN RSA PRIVATE KEY"
+inurl:/.well-known/security.txt
+inurl:/.well-known/openid-configuration
+inurl:/.well-known/assetlinks.json
+inurl:/.well-known/apple-app-site-association
+inurl:/security.txt "Contact"
+intitle:"Bug Bounty" inurl:security
+intitle:"Vulnerability Disclosure"
+intitle:"Responsible Disclosure"
+"2026" "AI security" filetype:pdf
+"2026" "LLM security" filetype:pdf
+"2026" "prompt injection" filetype:pdf
+"2026" "MCP security" filetype:pdf
+"2026" "supply chain attack" filetype:pdf
+"2026" "zero-day" "exploited in the wild"
+intitle:"2026" "threat report" filetype:pdf
+intitle:"AI" "incident report" 2026
+inurl:ai "admin" "login"
+inurl:llm "admin" "login"
+inurl:chat "api" "OpenAI"
+intitle:"LLM" "Playground"
+intitle:"AI Playground"
+intitle:"Prompt" "Library" "login"
+intext:"Your API key" "sk-"
+intext:"OPENAI_API_KEY="
+intext:"ANTHROPIC_API_KEY="
+intext:"HUGGING_FACE_HUB_TOKEN="
+intext:"api.openai.com/v1/chat/completions" filetype:log
+intext:"generativelanguage.googleapis.com" filetype:log
+intitle:"Index of" "checkpoints"
+intitle:"Index of" "safetensors"
+intitle:"Index of" "gguf"
+intitle:"Index of" "lora"
+inurl:/models/ "safetensors"
+inurl:/models/ "pytorch_model.bin"
+intitle:"Hugging Face" "Files and versions"
+site:huggingface.co "dataset" "private"
+site:huggingface.co "space" "api"

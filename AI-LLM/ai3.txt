@@ -1,0 +1,100 @@
+intitle:"LiteLLM"
+intitle:"LiteLLM API - Swagger UI"
+inurl:/ui "LiteLLM"
+inurl:/v1/models "LiteLLM"
+inurl:/model/info
+inurl:/key/generate
+"LiteLLM" "LITELLM_MASTER_KEY" filetype:env
+"LiteLLM" "CVE-2026-59822"
+"LiteLLM" "CVE-2026-42271"
+"LiteLLM" "/mcp" "tools"
+inurl:/model_group/info "LiteLLM"
+inurl:/global/spend/logs "LiteLLM"
+inurl:/key/list "LiteLLM"
+inurl:/user/list "LiteLLM"
+inurl:/team/list "LiteLLM"
+inurl:/guardrails/list "LiteLLM"
+"LiteLLM" "DATABASE_URL" filetype:env
+"LiteLLM" "REDIS_HOST" filetype:env
+inurl:/spend/logs "LiteLLM"
+inurl:/model_group/health "LiteLLM"
+inurl:/v1/model/info "LiteLLM"
+"LiteLLM" "SALT_KEY" filetype:env
+"LiteLLM" "proxy_config.yaml"
+intitle:"MLflow"
+inurl:/api/2.0/mlflow/experiments
+inurl:/mlflow/ "Experiments"
+"MLflow" "backend-store-uri"
+inurl:/api/2.0/mlflow/runs/search
+inurl:/api/2.0/mlflow/registered-models/search
+"mlflow" "AWS_ACCESS_KEY_ID" filetype:env
+inurl:/mlflow/artifacts
+intitle:"MLflow" "Models"
+"MLflow" "sqlite:///" filetype:env
+inurl:/api/2.0/mlflow/experiments/list
+intitle:"MLflow" "Tracking"
+"mlflow" "artifact_location"
+intitle:"Jupyter Notebook"
+intitle:"JupyterLab"
+inurl:/tree "Jupyter"
+inurl:/api/kernels
+inurl:/lab/tree/
+"Jupyter Notebook" -"Sign Up" -"Log In"
+inurl:/api/sessions "Jupyter"
+inurl:/api/contents "Jupyter"
+intitle:"Jupyter" "token="
+"jupyter_server_config" "password"
+filetype:ipynb "OPENAI_API_KEY"
+filetype:ipynb "aws_secret_access_key"
+inurl:/notebooks/ "Jupyter"
+intitle:"Jupyter" "Terminal"
+inurl:/terminals/1 "Jupyter"
+"jupyter" "notebook_dir"
+filetype:ipynb "sk-proj-"
+intitle:"Ray Dashboard"
+inurl:/#/jobs "Ray"
+"Ray Dashboard" inurl:8265
+inurl:/api/jobs/ "Ray"
+inurl:/nodes "Ray Dashboard"
+inurl:/logs "Ray Dashboard"
+inurl:/#/cluster "Ray"
+intitle:"Ray" "Serve"
+inurl:/-/routes "Ray Serve"
+intitle:"Kubeflow"
+inurl:/pipeline/ "Kubeflow"
+inurl:/api/v1/namespaces "Kubeflow"
+intitle:"Kubeflow Central Dashboard"
+inurl:/jupyter/ "Kubeflow"
+inurl:/models/ "Kubeflow"
+inurl:/pipeline/#/runs "Kubeflow"
+intitle:"Katib" "Experiments"
+intitle:"Airflow"
+inurl:/admin/airflow/
+inurl:/dags "Airflow"
+"Airflow" "fernet_key" filetype:py
+inurl:/home "Airflow"
+inurl:/graph?dag_id=
+intitle:"Airflow" "DAGs"
+inurl:/api/v1/dags "Airflow"
+intitle:"Airflow" "Connections"
+inurl:/connection/list/ "Airflow"
+"airflow.cfg" "sql_alchemy_conn"
+inurl:/wandb/ "runs"
+intitle:"Weights & Biases"
+inurl:/api/v1/entity "wandb"
+"WANDB_API_KEY" filetype=env
+inurl:/wandb/settings
+intitle:"Weights & Biases" "Projects"
+intitle:"Label Studio"
+inurl:/api/projects "Label Studio"
+intitle:"Label Studio" "Projects"
+"LABEL_STUDIO_API_KEY" filetype=env
+intitle:"DVC" "Experiments"
+inurl:/.dvc/config
+"dvc remote" "access_key_id"
+inurl:/api/models "Hugging Face"
+intitle:"Hugging Face" "Files and versions"
+"HF_TOKEN" filetype=env
+intitle:"Dagshub" "Repositories"
+intitle:"Comet" "Experiments"
+intitle:"Chroma" "Collections"

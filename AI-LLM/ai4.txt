@@ -1,0 +1,100 @@
+intitle:"Attu"
+intitle:"Milvus"
+inurl:/v2/vectordb/
+inurl:/v2/vectordb/collections/list
+intitle:"Milvus" "Collections"
+inurl:/v2/vectordb/entities/query
+"milvus" "MILVUS_URI" filetype=env
+inurl:19530 "milvus"
+inurl:9091/metrics "milvus"
+intitle:"Milvus" "Attu" "Connect"
+inurl:/api/v1/collections "Milvus"
+"milvus" "default" "collection"
+intitle:"Milvus" "Data"
+"milvus" "MILVUS_PASSWORD" filetype=env
+intitle:"Weaviate"
+inurl:/v1/schema "Weaviate"
+inurl:/v1/objects "Weaviate"
+inurl:/v1/classifications "Weaviate"
+inurl:/v1/graphql "Weaviate"
+inurl:/v1/meta "Weaviate"
+"WEAVIATE_API_KEY" filetype=env
+intitle:"Weaviate" "Query"
+inurl:8080/v1/objects "Weaviate"
+"weaviate" "AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED"
+inurl:/v1/batch/objects "Weaviate"
+intitle:"Weaviate" "Schema"
+inurl:/v1/nodes "Weaviate"
+inurl:/api/v1/collections "Qdrant"
+inurl:6333/dashboard "Qdrant"
+intitle:"Qdrant" "Dashboard"
+inurl:/collections "Qdrant"
+inurl:/api/v1/snapshots "Qdrant"
+intitle:"Qdrant" "Web UI"
+"QDRANT_API_KEY" filetype=env
+inurl:6333/collections "Qdrant"
+inurl:6334 "qdrant"
+"qdrant" "service" filetype=yaml
+inurl:6333/aliases "Qdrant"
+inurl:6333/cluster "Qdrant"
+intitle:"Qdrant" "Collections"
+inurl:/api/v1/collections "Qdrant" "points"
+inurl:/api/v1/heartbeat "Chroma"
+inurl:/api/v1/collections "Chroma"
+"chroma" "CHROMA_SERVER_AUTH"
+inurl:8000/api/v1 "Chroma"
+"CHROMA_SERVER_AUTH_CREDENTIALS" filetype=env
+inurl:/api/v2/tenants "Chroma"
+"chroma" "persist_directory"
+intitle:"Chroma" "Query"
+inurl:/api/v1/version "Chroma"
+intitle:"Vespa" "Application"
+intitle:"Valentina" "Vector"
+intitle:"LanceDB"
+intitle:"DeepLake" "Datasets"
+intitle:"Marqo"
+intitle:"Typesense" "Collections"
+intitle:"Meilisearch"
+inurl:/indexes "Meilisearch"
+intitle:"OpenSearch" "Dashboards"
+inurl:/_cat/indices "OpenSearch"
+"Elasticsearch" "cluster_name" inurl:9200
+intitle:"Elasticsearch" "You Know, for Search"
+"Model Context Protocol" "tools" intitle:index
+"Model Context Protocol" inurl:sse
+"Model Context Protocol" inurl:mcp
+"mcp" "tools/list" inurl:/
+"mcp" "initialize" inurl:/
+inurl:/sse "MCP"
+inurl:/mcp "server"
+inurl:/messages "MCP"
+intitle:"MCP" "Tools"
+intitle:"MCP Server"
+intext:"mcpServers" inurl:.json
+intext:"@modelcontextprotocol/sdk"
+intext:"fastmcp" "mcp.run"
+inurl:mcp "Bearer" "tools"
+inurl:mcp "api_key"
+"OpenClaw" "api/v1"
+intitle:"Clawdbot"
+intitle:"OpenClaw"
+inurl:18789 "api/v1"
+"Nginx UI" "CVE-2026-33032"
+"CVE-2026-33032" "Nginx UI"
+site:github.com "mcpServers" "apiKey"
+site:github.com "mcpServers" "OPENAI_API_KEY"
+site:github.com "mcpServers" "ANTHROPIC_API_KEY"
+site:github.com "mcpServers" "GITHUB_TOKEN"
+site:github.com "mcpServers" "AWS_SECRET_ACCESS_KEY"
+site:github.com "mcpServers" "DATABASE_URL"
+site:github.com "mcpServers" "SUPABASE"
+site:github.com "mcpServers" "STRIPE"
+site:github.com path:.cursor/mcp.json
+site:github.com path:.cursor/mcp.json "env"
+site:github.com "claude_desktop_config.json" "command"
+site:github.com "claude_desktop_config.json" "API_KEY"
+site:github.com path:.vscode/mcp.json
+site:github.com path:.windsurf/mcp.json
+site:github.com "cline_mcp_settings.json"
+site:github.com "mcp.json" "apiKey"
+site:github.com "mcp.json" "token"

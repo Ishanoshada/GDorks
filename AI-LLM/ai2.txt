@@ -1,0 +1,100 @@
+intitle:"Open WebUI"
+intitle:"Open WebUI" -github.com
+inurl:/api/v1/auths
+inurl:/auth "Open WebUI"
+inurl:/api/models "Open WebUI"
+intext:"Open WebUI" "sign in"
+"Open WebUI" "admin" filetype:env
+inurl:/api/v1/users "Open WebUI"
+inurl:/api/config "Open WebUI"
+intitle:"Open WebUI" "New Chat"
+intitle:"Open WebUI" "Workspace"
+inurl:/api/v1/chats "Open WebUI"
+inurl:/api/v1/prompts "Open WebUI"
+inurl:/api/v1/tools "Open WebUI"
+"WEBUI_SECRET_KEY" filetype:env
+"Open WebUI" "pipelines"
+intitle:"Flowise"
+intitle:"Flowise - Build AI Apps"
+inurl:/api/v1/chatflows
+inurl:/api/v1/prediction
+inurl:/api/v1/tools
+intitle:"Flowise" inurl:3000
+"Flowise" "FLOWISE_USERNAME" filetype:env
+"Flowise" "FLOWISE_PASSWORD" filetype:env
+inurl:/api/v1/credentials "Flowise"
+inurl:/api/v1/variables "Flowise"
+inurl:/api/v1/assistants "Flowise"
+"CVE-2026-40933" Flowise
+intitle:"Flowise" "Chatflows"
+inurl:/api/v1/nodes "Flowise"
+inurl:/api/v1/document-store "Flowise"
+inurl:/api/v1/openai-assistants "Flowise"
+intitle:"n8n"
+intitle:"n8n.io"
+intext:"n8n:config:sentry"
+inurl:/rest/workflows
+inurl:/rest/login
+inurl:/workflow "n8n"
+inurl:/webhook-test
+inurl:/webhook-waiting
+"n8n" "N8N_ENCRYPTION_KEY" filetype:env
+"n8n" "N8N_API_KEY" site:github.com
+inurl:/rest/credentials "n8n"
+inurl:/rest/executions "n8n"
+inurl:/rest/settings "n8n"
+inurl:/rest/active-workflows "n8n"
+inurl:/rest/users "n8n"
+intitle:"n8n" "Workflows"
+inurl:/api/v1/workflows "n8n"
+"n8n" "DB_POSTGRESDB_PASSWORD" filetype:env
+"n8n" "EXECUTIONS_DATA_PRUNE" filetype:env
+intitle:"Dify"
+inurl:/console/api/setup
+inurl:/console/api/installed-apps
+inurl:/api/v1/completion-messages
+intext:"Dify" "workflow"
+"dify" "APP_SECRET_KEY" filetype:env
+"dify" "VECTOR_STORE" filetype:env
+inurl:/console/api/apps "Dify"
+inurl:/explore/apps "Dify"
+inurl:/api/v1/chat-messages "Dify"
+inurl:/console/api/workspaces "Dify"
+"dify" "SECRET_KEY" filetype:env
+inurl:/console/api/datasets "Dify"
+inurl:/console/api/plugins "Dify"
+inurl:/api/v1/workflows/run "Dify"
+intitle:"Dify" "Studio"
+"dify" "DB_PASSWORD" filetype:env
+intitle:"Langflow"
+inurl:/api/v1/run
+inurl:/api/v1/flows
+inurl:/lf/ "Langflow"
+"Langflow" "LANGFLOW_API_KEY"
+"langflow.db" "Flow"
+inurl:/api/v1/monitor "Langflow"
+inurl:/api/v1/build "Langflow"
+intitle:"Langflow" "Playground"
+inurl:/api/v1/validate/code
+inurl:/api/v1/store "Langflow"
+intitle:"Langflow" "Flows"
+inurl:/api/v1/all "Langflow"
+intitle:"RAGFlow"
+inurl:/api/v1/datasets
+intext:"RAGFlow" "Knowledge"
+"ragflow" "MYSQL_PASSWORD" filetype:env
+inurl:/api/v1/chats "RAGFlow"
+inurl:/api/v1/documents "RAGFlow"
+inurl:/api/v1/user/info "RAGFlow"
+"ragflow" "MINIO_PASSWORD" filetype:env
+inurl:/api/v1/datasets "RAGFlow"
+intitle:"RAGFlow" "Assistant"
+intitle:"ComfyUI"
+inurl:/api/prompt
+inurl:/api/history
+inurl:/view?filename=
+inurl:/upload/image
+"ComfyUI" "extra_model_paths.yaml"
+inurl:/object_info "ComfyUI"
+inurl:/queue "ComfyUI"
+inurl:/system_stats "ComfyUI"

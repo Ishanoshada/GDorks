@@ -107,6 +107,30 @@ Dive into the world of Google dorks with over 320+ categories and a whopping 3M+
     - README.md
     - 1.txt
     - ...
+  - AI-LLM/
+    - ai1.txt
+    - ai2.txt
+    - ai3.txt
+    - ai4.txt
+    - ai5.txt
+  - Cloud-K8s/
+    - cloud1.txt
+    - cloud2.txt
+    - cloud3.txt
+    - cloud4.txt
+    - cloud5.txt
+  - CVE-2026/
+    - cve2026-1.txt
+    - cve2026-2.txt
+    - cve2026-3.txt
+    - cve2026-4.txt
+    - cve2026-5.txt
+  - IoT-Edge/
+    - iot1.txt
+    - iot2.txt
+    - iot3.txt
+    - iot4.txt
+    - iot5.txt
   - CCTV/
    - README.md
    - cctv.txt

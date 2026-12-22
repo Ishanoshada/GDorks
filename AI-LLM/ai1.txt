@@ -1,0 +1,100 @@
+intitle:"Ollama"
+intext:"Ollama is running"
+inurl:11434
+inurl:/api/tags
+inurl:/api/generate
+inurl:/api/chat
+"Ollama" "api/tags" "models"
+"Ollama is running" -github.com
+intitle:"Ollama" intext:"models"
+"Ollama" "11434" "api"
+inurl:11434/api/ps
+inurl:11434/api/show
+inurl:11434/api/pull
+"Ollama" "modelfile"
+"Ollama" "keep_alive"
+intitle:"vLLM"
+intext:"vLLM" "OpenAI Compatible"
+inurl:/v1/models "vLLM"
+inurl:/v1/chat/completions "vLLM"
+intitle:"FastAPI" intext:"vLLM"
+intitle:"Swagger UI" intext:"vLLM"
+inurl:8000 "vLLM" "models"
+"vllm" "tensor-parallel-size" filetype:yaml
+"vllm" "api_key" filetype:yaml
+"vllm" "max-model-len" filetype:yaml
+"vllm" "served-model-name" filetype:yaml
+"vllm" "gpu-memory-utilization" filetype:yaml
+intitle:"LocalAI"
+inurl:/v1/models "LocalAI"
+"LocalAI" "OPENAI_API_KEY" filetype:env
+intitle:"LocalAI" "API"
+inurl:8080 "LocalAI"
+"LOCALAI_API_KEY" filetype:env
+intitle:"llama.cpp"
+inurl:8080 "llama.cpp"
+intitle:"llama.cpp" "slots"
+intext:"llama.cpp" "completion"
+"llama-server" "port" inurl:/
+inurl:/completion "llama.cpp"
+inurl:/health "llama.cpp"
+inurl:/props "llama.cpp"
+intitle:"Xinference"
+inurl:/v1/models "Xinference"
+"Xinference" "XINFERENCE_HOME"
+inurl:9997 "Xinference"
+intext:"Xinference" "Launch"
+intitle:"LM Studio"
+inurl:1234/v1/models
+inurl:1234 "LM Studio"
+"LM Studio" "local server" inurl:1234
+inurl:/v1/models "LM Studio"
+intext:"LM Studio" "OpenAI"
+intitle:"Text generation web UI"
+intitle:"Text Generation WebUI"
+inurl:5000 "text-generation-webui"
+"text-generation-webui" "api" inurl:5000
+inurl:/api/v1/model "text-generation"
+intitle:"oobabooga"
+"oobabooga" "api" inurl:5000
+intitle:"KoboldAI"
+intitle:"KoboldCpp"
+inurl:5001 "koboldcpp"
+intitle:"SillyTavern"
+inurl:8000 "SillyTavern"
+"st-console" "login"
+intitle:"Text Generation Inference"
+inurl:/generate "HuggingFace"
+inurl:/generate_stream "tgi"
+"Text Generation Inference" "Hugging Face"
+inurl:8080 "/info" "tgi"
+intitle:"Triton Inference Server"
+inurl:/v2/models "Triton"
+inurl:/v2/health/ready "Triton"
+intitle:"TensorFlow Serving"
+inurl:/v1/models "TensorFlow Serving"
+intitle:"ONNX Runtime Server"
+inurl:/v1/models "ONNX"
+intitle:"TorchServe"
+inurl:/predictions "TorchServe"
+inurl:/models "TorchServe"
+intitle:"BentoML"
+inurl:/docs "BentoML"
+intitle:"Ray Serve"
+inurl:/-/health "Ray Serve"
+intitle:"Jan" "Local AI"
+inurl:1337 "Jan"
+intitle:"GPT4All"
+inurl:/v1/models "GPT4All"
+intitle:"Msty"
+intitle:"Cortex" "models"
+intitle:"NVIDIA NIM"
+inurl:/v1/models "NIM"
+inurl:/v1/models "DeepSeek"
+inurl:/v1/models "Qwen"
+inurl:/v1/models "Llama"
+inurl:/v1/models "Mistral"
+inurl:/v1/models "Phi-3"
+inurl:/v1/models "Gemma"
+inurl:/v1/embeddings
+inurl:/v1/completions

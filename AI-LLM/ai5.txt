@@ -1,0 +1,100 @@
+site:github.com "sk-proj-" -test
+site:github.com "sk-ant-api03-" -test
+site:github.com "sk-or-v1-" -test
+site:github.com "hf_" "huggingface" -test
+site:github.com "AIzaSy" "gemini" -test
+site:github.com "AIzaSy" "maps" -test
+site:github.com "gsk_" "groq" -test
+site:github.com "xai-" "XAI_API_KEY"
+site:github.com "r8_" "replicate"
+site:github.com "ghp_" -test
+site:github.com "github_pat_" -test
+site:github.com "xoxb-" -test
+site:github.com "xoxp-" -test
+site:github.com "xapp-" -test
+site:github.com "AKIA" "aws_secret_access_key"
+site:github.com "aws_secret_access_key" "=" -test
+site:github.com "ASIA" "aws_access_key_id"
+site:github.com "AZURE_OPENAI_API_KEY"
+site:github.com "ANTHROPIC_API_KEY" "=" -test
+site:github.com "OPENAI_API_KEY" "=" -test
+site:github.com "GOOGLE_API_KEY" "=" -test
+site:github.com "MISTRAL_API_KEY"
+site:github.com "COHERE_API_KEY"
+site:github.com "DEEPSEEK_API_KEY"
+site:github.com "DASHSCOPE_API_KEY"
+site:github.com "GEMINI_API_KEY"
+site:github.com "ELEVENLABS_API_KEY"
+site:github.com "LANGFUSE_SECRET_KEY"
+site:github.com "PINECONE_API_KEY"
+site:github.com "WEAVIATE_API_KEY"
+site:github.com "SUPABASE_SERVICE_ROLE_KEY"
+site:github.com "STRIPE_SECRET_KEY" "sk_live_"
+site:github.com "NPM_TOKEN" "=" -test
+site:github.com "PYPI_TOKEN"
+site:github.com "DOCKER_PASSWORD"
+site:github.com "DOCKER_AUTH_CONFIG"
+site:github.com "KUBECONFIG" "BEGIN CERTIFICATE"
+site:github.com "VAULT_TOKEN"
+site:github.com "SLACK_WEBHOOK_URL" "hooks.slack.com"
+site:github.com "DISCORD_WEBHOOK" "discord.com/api/webhooks"
+site:github.com "TELEGRAM_BOT_TOKEN"
+site:github.com "TWILIO_AUTH_TOKEN"
+site:github.com "SENDGRID_API_KEY"
+site:github.com "CLOUDFLARE_API_TOKEN"
+site:github.com "VERCEL_TOKEN"
+site:github.com "NETLIFY_AUTH_TOKEN"
+site:github.com "DATABASE_URL" "postgres://" -test
+site:github.com "DATABASE_URL" "mysql://" -test
+site:github.com "REDIS_URL" "redis://" -test
+site:github.com "MONGODB_URI" "mongodb+srv://"
+site:gist.github.com "OPENAI_API_KEY"
+site:gist.github.com "sk-proj-"
+site:gist.github.com "AWS_SECRET_ACCESS_KEY"
+site:gitlab.com "OPENAI_API_KEY"
+site:pastebin.com "OPENAI_API_KEY"
+site:pastebin.com "sk-proj-"
+site:pastebin.com "AWS_SECRET_ACCESS_KEY"
+intitle:"Index of" ".env"
+intitle:"Index of" ".env.local"
+intitle:"Index of" ".env.production"
+intitle:"Index of" ".env.bak"
+intitle:"Index of" "credentials.json"
+intitle:"Index of" "service-account.json"
+intitle:"Index of" "id_rsa"
+intitle:"Index of" "id_ed25519"
+intitle:"Index of" ".pem"
+intitle:"Index of" "checkpoints"
+intitle:"Index of" "safetensors"
+intitle:"Index of" "gguf"
+intitle:"Index of" "lora"
+inurl:/models/ "safetensors"
+inurl:/models/ "pytorch_model.bin"
+filetype:env "OPENAI_API_KEY"
+filetype:env "ANTHROPIC_API_KEY"
+filetype:env "AWS_SECRET_ACCESS_KEY"
+filetype:env "GEMINI_API_KEY"
+filetype:env "DATABASE_URL"
+filetype:env "STRIPE_SECRET_KEY"
+filetype:env "SUPABASE_SERVICE_ROLE_KEY"
+filetype:env "LITELLM_MASTER_KEY"
+filetype:env "N8N_ENCRYPTION_KEY"
+filetype:env "FLOWISE_SECRETKEY_OVERWRITE"
+filetype:yaml "api_key:" "openai"
+filetype:yml "OPENAI_API_KEY"
+filetype:json "type": "service_account"
+filetype:json "private_key" "client_email"
+filetype:json "sk-proj-"
+filetype:log "Authorization: Bearer"
+filetype:log "api_key="
+filetype:sql "INSERT INTO" "api_keys"
+inurl:/api-keys "OpenAI"
+inurl:/settings/api "API Keys"
+site:github.com "postinstall" "curl" "package.json"
+site:github.com "preinstall" "wget" "package.json"
+site:github.com "postinstall" "base64" "package.json"
+site:github.com "requirements.txt" "git+https://"
+site:github.com "package.json" "NPM_TOKEN"
+site:github.com "docker-compose" "OPENAI_API_KEY"
+site:github.com "docker-compose" "AWS_SECRET_ACCESS_KEY"
+intext:"OPENAI_API_KEY="
